@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<table border="1">
+<tr>
+    <th>ID</th><th>Name</th><th>Age</th><th>Disease</th><th>Doctor</th><th>Action</th>
+</tr>
+
+<tr th:each="p : ${list}">
+    <td th:text="${p.id}"></td>
+    <td th:text="${p.name}"></td>
+    <td th:text="${p.age}"></td>
+    <td th:text="${p.disease}"></td>
+    <td th:text="${p.doctor}"></td>
+    <td>
+        <a th:href="@{/edit/{id}(id=${p.id})}">Edit</a>
+        <a th:href="@{/delete/{id}(id=${p.id})}">Delete</a>
+    </td>
+</tr>
+</table>
+</body>
+</html>

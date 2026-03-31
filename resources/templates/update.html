@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<form action="/update" method="post">
+    <input type="hidden" name="id" th:value="${patient.id}">
+    
+    Name: <input type="text" name="name" th:value="${patient.name}"><br>
+    Age: <input type="number" name="age" th:value="${patient.age}"><br>
+    Disease: <input type="text" name="disease" th:value="${patient.disease}"><br>
+    Doctor: <input type="text" name="doctor" th:value="${patient.doctor}"><br>
+    
+    <button type="submit">Update</button>
+</form>
+</body>
+</html>
